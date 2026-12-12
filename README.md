@@ -1,6 +1,6 @@
 # CCleaner · 2026
 
-<img src="https://www.ccleaner.com/ccleaner/images/ccleaner-professional/hero.png" width="60%" />
+<img src="https://cdn-uat.ccleaner.com/site/0uhgrf0l/ccleaner-pro-challenge-screen.png" width="60%" />
 
 **CCleaner** is an advanced PC cleaning and optimization solution designed to improve Windows performance, remove unnecessary files and protect user privacy. It combines system cleanup, application management, driver updates, performance optimization and automated maintenance tools in one convenient interface.
 
